@@ -1,0 +1,52 @@
+<script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+
+<a-scene background="color: #D9E8F0">
+  <!-- Floor -->
+  <a-box position="0 -0.05 -2" width="5" height="0.1" depth="4" color="#D8C2A8"></a-box>
+
+  <!-- Walls -->
+  <a-box position="0 1.5 -4" width="5" height="3" depth="0.1" color="#E8DCC4"></a-box>
+  <a-box position="-2.5 1.5 -2" width="0.1" height="3" depth="4" color="#E8DCC4"></a-box>
+  <a-box position="2.5 1.5 -2" width="0.1" height="3" depth="4" color="#E8DCC4"></a-box>
+
+  <!-- Bed -->
+  <a-entity id="bed">
+    <!-- Headboard -->
+    <a-box position="0 0.65 -3.9" width="1.7" height="1.1" depth="0.1" color="#6F472C"></a-box>
+    <!-- Frame -->
+    <a-box position="0 0.25 -2.8" width="1.6" height="0.25" depth="2.1" color="#8B5E3C"></a-box>
+    <!-- Mattress -->
+    <a-box position="0 0.5 -2.8" width="1.5" height="0.25" depth="2.05" color="#F4F1EA"></a-box>
+    <!-- Blanket -->
+    <a-box position="0 0.65 -2.45" width="1.54" height="0.06" depth="1.4" color="#5E7F8C"></a-box>
+    <!-- Pillows -->
+    <a-box position="-0.37 0.69 -3.55" width="0.6" height="0.13" depth="0.4" color="#FFFFFF"></a-box>
+    <a-box position="0.37 0.69 -3.55" width="0.6" height="0.13" depth="0.4" color="#FFFFFF"></a-box>
+    <!-- Legs -->
+    <a-box position="-0.72 0.065 -3.75" width="0.1" height="0.13" depth="0.1" color="#6F472C"></a-box>
+    <a-box position="0.72 0.065 -3.75" width="0.1" height="0.13" depth="0.1" color="#6F472C"></a-box>
+    <a-box position="-0.72 0.065 -1.83" width="0.1" height="0.13" depth="0.1" color="#6F472C"></a-box>
+    <a-box position="0.72 0.065 -1.83" width="0.1" height="0.13" depth="0.1" color="#6F472C"></a-box>
+  </a-entity>
+
+  <!-- Nightstand -->
+  <a-entity id="nightstand" position="1.2 0 -3.7">
+    <!-- Body -->
+    <a-box position="0 0.32 0" width="0.5" height="0.45" depth="0.45" color="#8B5E3C"></a-box>
+    <!-- Top -->
+    <a-box position="0 0.57 0" width="0.56" height="0.05" depth="0.49" color="#6F472C"></a-box>
+    <!-- Drawers -->
+    <a-box position="0 0.43 0.23" width="0.42" height="0.17" depth="0.02" color="#A8764F"></a-box>
+    <a-box position="0 0.21 0.23" width="0.42" height="0.17" depth="0.02" color="#A8764F"></a-box>
+    <!-- Knobs -->
+    <a-sphere position="0 0.43 0.255" radius="0.025" color="#D4AF37"></a-sphere>
+    <a-sphere position="0 0.21 0.255" radius="0.025" color="#D4AF37"></a-sphere>
+    <!-- Legs -->
+    <a-box position="-0.2 0.05 -0.18" width="0.05" height="0.1" depth="0.05" color="#6F472C"></a-box>
+    <a-box position="0.2 0.05 -0.18" width="0.05" height="0.1" depth="0.05" color="#6F472C"></a-box>
+    <a-box position="-0.2 0.05 0.18" width="0.05" height="0.1" depth="0.05" color="#6F472C"></a-box>
+    <a-box position="0.2 0.05 0.18" width="0.05" height="0.1" depth="0.05" color="#6F472C"></a-box>
+  </a-entity>
+
+  <a-camera position="0 1.6 0" look-controls wasd-controls="acceleration: 18"></a-camera>
+</a-scene>
